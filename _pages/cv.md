@@ -30,8 +30,7 @@ I am the **principal investigator of two competitively awarded projects**: a **2
 ## Academic Appointment
 
 **Postdoctoral Researcher and Assistant Researcher — Current**  
-Department of Automation, Tsinghua University, China  
-Research group: [Gao Huang](https://gaohuang-net.github.io/), [LEAP Lab](https://www.leaplab.ai/members).
+Department of Automation, Tsinghua University, China.
 
 ## Education and Research Training
 

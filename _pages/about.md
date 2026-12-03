@@ -9,7 +9,7 @@ redirect_from:
 
 ## About Me
 
-I am **Jiaqi Wu (吴佳奇)**, a **Postdoctoral Researcher and Assistant Researcher** in the Department of Automation at **Tsinghua University**, working with [Gao Huang](https://gaohuang-net.github.io/) in [LEAP Lab](https://www.leaplab.ai/members).
+I am **Jiaqi Wu (吴佳奇)**, a **Postdoctoral Researcher and Assistant Researcher** in the Department of Automation at **Tsinghua University**.
 
 My research focuses on **multimodal perception and distributed edge intelligence**: how to make intelligent systems perceive reliably in challenging environments and operate efficiently with limited computing and communication resources. I study visual grounding with vision-language models, visual enhancement and object detection, and collaborative learning and inference across cloud, edge, and terminal devices. My application interests include underground mining, underwater sensing, and power infrastructure inspection.
 
@@ -52,7 +52,7 @@ I received my Ph.D. in Information and Communication Engineering from **China Un
 
 ## Academic Background
 
-- **Current appointment:** Postdoctoral Researcher and Assistant Researcher, Department of Automation, Tsinghua University; working with Gao Huang.
+- **Current appointment:** Postdoctoral Researcher and Assistant Researcher, Department of Automation, Tsinghua University.
 - **Ph.D.:** Information and Communication Engineering, China University of Mining and Technology (Beijing); supervised by Zijian Tian.
 - **Joint doctoral research:** Department of Electrical and Computer Engineering, University of British Columbia; supported by the China Scholarship Council, with Victor C. M. Leung and Zehua Wang.
 - **Graduate study:** entered China University of Mining and Technology (Beijing) in 2019 and progressed to the combined master's–Ph.D. track in 2021.
