@@ -19,7 +19,7 @@ Department of Automation, Tsinghua University, Beijing, China
 
 I study **multimodal perception and distributed edge intelligence**, with an emphasis on reliable visual understanding in challenging environments and efficient learning and inference on resource-constrained devices. My work connects vision-language models, image enhancement and object detection with federated learning and cloud–edge–terminal collaboration.
 
-I am the **principal investigator of two competitively awarded projects**: a **2026 NSFC Young Scientists Fund (Category C) project** and a **2026 CPSF–CCTEG Joint Special Funding project**. My publication record includes **16 published or accepted papers**. Representative contributions include a **first-author survey accepted by IEEE Communications Surveys & Tutorials**, a **first-author paper accepted to AAAI 2027**, first-author papers in IEEE Transactions on Mobile Computing, IEEE Transactions on Multimedia and ICCV, and a **corresponding-author paper at CVPR 2026**. I serve as **Leader Area Chair of an ICASSP 2027 Special Session**.
+I am the **principal investigator of two competitively awarded projects**: a **2026 NSFC Young Scientists Fund (Category C) project** and a **2026 CPSF–CCTEG Joint Special Funding project**. My selected publications include **13 published or accepted papers**. Representative contributions include a **first-author survey accepted by IEEE Communications Surveys & Tutorials**, a **first-author paper accepted to AAAI 2027**, first-author papers in IEEE Transactions on Mobile Computing, IEEE Transactions on Multimedia and ICCV, and a **corresponding-author paper at CVPR 2026**. I serve as **Leader Area Chair of an ICASSP 2027 Special Session**.
 
 ## Research Interests
 
