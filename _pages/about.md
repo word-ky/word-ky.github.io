@@ -13,7 +13,7 @@ I am **Jiaqi Wu (吴佳奇)**, a **Postdoctoral Researcher and Assistant Researc
 
 My research focuses on **multimodal perception and distributed edge intelligence**: how to make intelligent systems perceive reliably in challenging environments and operate efficiently with limited computing and communication resources. I study visual grounding with vision-language models, visual enhancement and object detection, and collaborative learning and inference across cloud, edge, and terminal devices. My application interests include underground mining, underwater sensing, and power infrastructure inspection.
 
-I am the **principal investigator of a 2026 NSFC Young Scientists Fund (Category C) project** and a **2026 CPSF–CCTEG Joint Special Funding project**. My publication record includes **15 published or accepted papers**, with first-author work in IEEE Communications Surveys & Tutorials (COMST; accepted), IEEE Transactions on Mobile Computing, IEEE Transactions on Multimedia, and ICCV, and corresponding-author work at CVPR. My recent first-author COMST survey brings together the architectures, resource management, collaborative learning, communication, and security foundations of cloud–edge–terminal intelligence. I also serve as **Leader Area Chair of an ICASSP 2027 Special Session** on distributed multimodal signal understanding with foundation models.
+I am the **principal investigator of a 2026 NSFC Young Scientists Fund (Category C) project** and a **2026 CPSF–CCTEG Joint Special Funding project**. My publication record includes **16 published or accepted papers**, with first-author work in IEEE Communications Surveys & Tutorials (COMST; accepted), IEEE Transactions on Mobile Computing, IEEE Transactions on Multimedia, ICCV, and AAAI (2027; accepted), and corresponding-author work at CVPR. My recent first-author COMST survey brings together the architectures, resource management, collaborative learning, communication, and security foundations of cloud–edge–terminal intelligence. I also serve as **Leader Area Chair of an ICASSP 2027 Special Session** on distributed multimodal signal understanding with foundation models.
 
 I received my Ph.D. in Information and Communication Engineering from **China University of Mining and Technology (Beijing)**, supervised by [Zijian Tian](https://ai.cumtb.edu.cn/en/info/1115/1331.htm). During my doctoral training, I undertook CSC-supported joint research at the **University of British Columbia**, working with [Victor C. M. Leung](https://people.ece.ubc.ca/~vleung/) and [Zehua Wang](https://people.ece.ubc.ca/~zwang/).
 
@@ -21,6 +21,7 @@ I received my Ph.D. in Information and Communication Engineering from **China Un
 
 ## Recent News
 
+- **December 2026 — AAAI 2027 acceptance.** Our paper, **“CER: Generative Referring Expression Grounding as Compositional Evidence-Guided Ranking,”** has been accepted to **AAAI 2027**. I am the first author. [Details](/publication/2027-aaai-cer)
 - **November 2026 — COMST acceptance.** Our survey, **“A Survey on Cloud-Edge-Terminal Collaborative Intelligence in AIoT Networks,”** has been accepted for publication in **IEEE Communications Surveys & Tutorials**. I am the first author. [Paper](https://arxiv.org/abs/2508.18803) · [DOI](https://doi.org/10.1109/COMST.2026.3752275) · [University news](https://ai.cumtb.edu.cn/info/1593/6275.htm)
 - **2026 — Independent research funding.** Awarded an **NSFC Young Scientists Fund (Category C)** project as principal investigator, on underwater weak-target recognition through sonar data and physical priors.
 - **2026 — Joint Special Funding.** Awarded a **CPSF–CCTEG Joint Special Funding** project as principal investigator. The official second-batch list contains **54 recipients nationwide**; I am the sole recipient listed under **Research Direction 31, intelligent coal–rock recognition**.
@@ -61,4 +62,4 @@ I received my Ph.D. in Information and Communication Engineering from **China Un
 - **Leader Area Chair**, ICASSP 2027 Special Session: **“Distributed Multimodal Signal Understanding with Foundation Models.”**
 - **Journal reviewer:** IEEE Transactions on Mobile Computing; IEEE Transactions on Multimedia; IEEE Transactions on Industrial Informatics; IEEE Internet of Things Journal; Measurement; Computer Communications.
 
-*Last updated: November 26, 2026.*
+*Last updated: December 3, 2026.*

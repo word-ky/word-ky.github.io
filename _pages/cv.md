@@ -19,7 +19,7 @@ Department of Automation, Tsinghua University, Beijing, China
 
 I study **multimodal perception and distributed edge intelligence**, with an emphasis on reliable visual understanding in challenging environments and efficient learning and inference on resource-constrained devices. My work connects vision-language models, image enhancement and object detection with federated learning and cloud–edge–terminal collaboration.
 
-I am the **principal investigator of two competitively awarded projects**: a **2026 NSFC Young Scientists Fund (Category C) project** and a **2026 CPSF–CCTEG Joint Special Funding project**. My publication record includes **15 published or accepted papers**. Representative contributions include a **first-author survey accepted by IEEE Communications Surveys & Tutorials**, first-author papers in IEEE Transactions on Mobile Computing, IEEE Transactions on Multimedia and ICCV, and a **corresponding-author paper at CVPR 2026**. I serve as **Leader Area Chair of an ICASSP 2027 Special Session**.
+I am the **principal investigator of two competitively awarded projects**: a **2026 NSFC Young Scientists Fund (Category C) project** and a **2026 CPSF–CCTEG Joint Special Funding project**. My publication record includes **16 published or accepted papers**. Representative contributions include a **first-author survey accepted by IEEE Communications Surveys & Tutorials**, a **first-author paper accepted to AAAI 2027**, first-author papers in IEEE Transactions on Mobile Computing, IEEE Transactions on Multimedia and ICCV, and a **corresponding-author paper at CVPR 2026**. I serve as **Leader Area Chair of an ICASSP 2027 Special Session**.
 
 ## Research Interests
 
@@ -66,6 +66,8 @@ Role: **Project Lead**.
 ## Selected Publications
 
 ### Accepted for Publication
+
+**Jiaqi Wu**, Jianhua Liu, Kangqing Shen, Lixu Wang, Chengxi Hu, Liming Wu, and Jing Liu. **“CER: Generative Referring Expression Grounding as Compositional Evidence-Guided Ranking.”** *AAAI Conference on Artificial Intelligence (AAAI)*, **2027**. **Accepted. First author.** [Details](/publication/2027-aaai-cer)
 
 **Jiaqi Wu**, Jing Liu, Yang Liu, Lixu Wang, Zehua Wang, Wei Chen, Zijian Tian, Richard Yu, and Victor C. M. Leung. **“A Survey on Cloud-Edge-Terminal Collaborative Intelligence in AIoT Networks.”** *IEEE Communications Surveys & Tutorials*. **Accepted, 2026. First author.**  
 [DOI: 10.1109/COMST.2026.3752275](https://doi.org/10.1109/COMST.2026.3752275) · [arXiv](https://arxiv.org/abs/2508.18803) · [University news](https://ai.cumtb.edu.cn/info/1593/6275.htm)
@@ -121,4 +123,4 @@ The survey organizes cloud–edge–terminal intelligence around system architec
 
 - Class President, 2021 doctoral cohort, School of Artificial Intelligence, China University of Mining and Technology (Beijing).
 
-*Last updated: November 26, 2026.*
+*Last updated: December 3, 2026.*
