@@ -65,6 +65,8 @@ Role: **Project Lead**.
 
 ## Selected Publications
 
+\* Corresponding author.
+
 ### Accepted for Publication
 
 **Jiaqi Wu**, Jianhua Liu, Kangqing Shen, Lixu Wang, Chengxi Hu, Liming Wu, and Jing Liu. **“CER: Generative Referring Expression Grounding as Compositional Evidence-Guided Ranking.”** *AAAI Conference on Artificial Intelligence (AAAI)*, **2027**. **Accepted. First author.** [Details](/publication/2027-aaai-cer)
@@ -76,7 +78,7 @@ The survey organizes cloud–edge–terminal intelligence around system architec
 
 ### Published Papers
 
-1. Yuan Yao, Lixu Wang, **Jiaqi Wu**, et al. **“FedRE: A Representation Entanglement Framework for Model-Heterogeneous Federated Learning.”** *IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)*, **2026**. **Corresponding author.** [Paper](https://openaccess.thecvf.com/content/CVPR2026/papers/Yao_FedRE_A_Representation_Entanglement_Framework_for_Model-Heterogeneous_Federated_Learning_CVPR_2026_paper.pdf)
+1. Yuan Yao, Lixu Wang, **Jiaqi Wu**\*, et al. **“FedRE: A Representation Entanglement Framework for Model-Heterogeneous Federated Learning.”** *IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)*, **2026**. **Corresponding author.** [Paper](https://openaccess.thecvf.com/content/CVPR2026/papers/Yao_FedRE_A_Representation_Entanglement_Framework_for_Model-Heterogeneous_Federated_Learning_CVPR_2026_paper.pdf)
 
 2. **Jiaqi Wu**, Simin Chen, Jing Tang, Yuzhe Yang, Yiming Chen, Lixu Wang, Song Lin, Zehua Wang, Wei Chen, and Zijian Tian. **“FDPT: Federated Discrete Prompt Tuning for Black-Box Visual-Language Models.”** *IEEE/CVF International Conference on Computer Vision (ICCV)*, **2025**, pp. 2461–2470. **First author.** [Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Wu_FDPT_Federated_Discrete_Prompt_Tuning_for_Black-Box_Visual-Language_Models_ICCV_2025_paper.html)
 
